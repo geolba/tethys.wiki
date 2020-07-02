@@ -8,8 +8,8 @@ These instructions will get you a copy of the project up and running on your loc
 
 ### Install required software
 
-* [Solr](../Solr)
-* [PHP](../PHP)
+* [Solr](Solr)
+* [PHP](PHP)
 
 ## Installation
 
