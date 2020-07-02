@@ -1,17 +1,19 @@
-**TETHYS** - Data Publisher for Geoscience Austria is a digital data library and a data publisher for earth system science. Data can be georeferenced in time (date/time) and space (latitude, longitude, depth/height).    
+# Home
 
-## Resources
+**TETHYS** - Data Publisher for Geoscience Austria is a digital data library and a data publisher for earth system science. Data can be georeferenced in time (date/time) and space (latitude, longitude, depth/height)
 
-* [Tutorials](Tutorials)
-
-# Getting Started
+## Getting Started
 
 These instructions will get you a copy of the project up and running on your local machine for development and testing purposes. See deployment for notes on how to deploy the project on a live system.
+
+### Install required software
+
+* [Solr](installs/Solr.md)
+* PHP
 
 ## Installation
 
 Please check the official laravel installation guide for server requirements before you start. [Official Documentation](https://laravel.com/docs/6.x/installation#installation)
-
 
 Clone the repository
 
@@ -47,8 +49,6 @@ Grant folder permissions for webserver user
 To develop locally, you must run a local web server. 
 To run:
 
-```
- php artisan serve
-```
+`php artisan serve`
 
 This will start the server on <http://localhost:8080> from the current working directory.
