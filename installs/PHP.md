@@ -8,14 +8,13 @@
 
 **response**\
 The following additional packages will be installed:\
-  libonig4\
+  libgd3 libjbig0 libjpeg-turbo8 libjpeg8 libonig5 libpq5 libtiff5 libwebp6 php-common\
 Suggested packages:\
-  php-pear\
+  libgd-tools php-pear\
 The following NEW packages will be installed:\
-  libonig4 php7.4-cli php7.4-common php7.4-curl php7.4-fpm php7.4-gd
-  php7.4-json php7.4-mbstring php7.4-opcache php7.4-pgsql php7.4-readline
-  php7.4-xml php7.4-xsl\
-0 upgraded, 13 newly installed, 0 to remove and 16 not upgraded.
+  libgd3 libjbig0 libjpeg-turbo8 libjpeg8 libonig5 libpq5 libtiff5 libwebp6 php-common php7.4-cli php7.4-common
+  php7.4-curl php7.4-fpm php7.4-gd php7.4-json php7.4-mbstring php7.4-opcache php7.4-pgsql php7.4-readline php7.4-xml php7.4-xsl\
+0 upgraded, 21 newly installed, 0 to remove and 0 not upgraded.
 
 **php settings for nginx:**
 

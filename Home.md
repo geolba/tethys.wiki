@@ -8,8 +8,8 @@ These instructions will get you a copy of the project up and running on your loc
 
 ### Install required software
 
+* [System Tools Installation (Ubuntu)](SystemToolsUbuntu)
 * [Solr](Solr)
-* [PHP](PHP)
 
 ## Installation
 
@@ -46,7 +46,7 @@ Grant folder permissions for webserver user
 
 ## Local Development
 
-To develop locally, you must run a local web server. 
+To develop locally, you must run a local web server.
 To run:
 
 `php artisan serve`
