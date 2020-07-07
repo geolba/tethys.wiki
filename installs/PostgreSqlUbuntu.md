@@ -91,4 +91,4 @@ exit psql:\
 switch back to your os user:\
 `exit`
 
-[go mack to main installation](https://github.com/geolba/tethys/wiki#step-4.-download-and-install-tethys)
+[go mack to main installation](https://github.com/geolba/tethys/wiki#step-4-download-and-install-tethys)

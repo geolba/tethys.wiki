@@ -8,7 +8,7 @@
 
 **install curl:**
 
-`sudo apt install curl, unzip'
+`sudo apt install curl, unzip`
 
 ## Installation Nginx WebServer
 
