@@ -12,11 +12,11 @@ These instructions will get you a copy of the project up and running on your loc
 
 ### Step 2. install PostgreSQL database:
 
-* [PostgreSQL Installation an database creation (Ubuntu)](SystemToolsUbuntu)
+* [PostgreSQL Installation an database creation (Ubuntu)](PostgreSqlUbuntu)
 
 ### Step 3. install and configure Solr
 
-* [Solr on Ubuntu](Solr)
+* [Solr on Ubuntu](SolrUbuntu)
 
 ### Step 4. Download and Install Tethys:
 
