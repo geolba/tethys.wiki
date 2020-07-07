@@ -4,11 +4,11 @@
 
 **install git:**
 
-    sudo apt install git
+`sudo apt install git`
 
 **install curl:**
 
-    sudo apt install curl, unzip
+`sudo apt install curl, unzip'
 
 ## Installation Nginx WebServer
 
@@ -49,11 +49,11 @@ The following NEW packages will be installed:\
   php7.4-curl php7.4-fpm php7.4-gd php7.4-json php7.4-mbstring php7.4-opcache php7.4-pgsql php7.4-readline php7.4-xml php7.4-xsl\
 0 upgraded, 21 newly installed, 0 to remove and 0 not upgraded.
 
-**php settings for nginx:**
+After installing PHP 7.4, run the commands below to open PHP default config file for Nginx...
 
 + Open configuration file:\
 `sudo nano /etc/php/7.4/fpm/php.ini`
-+ Update the configuration file with these and save…
++ Then make the changes on the following lines below in the file and save. The value below are great settings to apply in your environments.
 
 ```ini
 file_uploads = On
@@ -101,3 +101,6 @@ Test your installation:\
 
 + Set adoptopjdk as default java version:\
 `sudo update-alternatives --config java`
+
++ test java installation:\
+`java -version`

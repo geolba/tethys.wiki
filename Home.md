@@ -6,12 +6,19 @@
 
 These instructions will get you a copy of the project up and running on your local machine for development and testing purposes. See deployment for notes on how to deploy the project on a live system.
 
-### Install required software
+### Step1: install required system tools and programming languages
 
 * [System Tools Installation (Ubuntu)](SystemToolsUbuntu)
-* [Solr](Solr)
 
-## Installation
+### Step 2. install PostgreSQL database:
+
+* [PostgreSQL Installation an database creation (Ubuntu)](SystemToolsUbuntu)
+
+### Step 3. install and configure Solr
+
+* [Solr on Ubuntu](Solr)
+
+### Step 4. Download and Install Tethys:
 
 Please check the official laravel installation guide for server requirements before you start. [Official Documentation](https://laravel.com/docs/6.x/installation#installation)
 
