@@ -22,13 +22,14 @@ These instructions will get you a copy of the project up and running on your loc
 
 Please check the official laravel installation guide for server requirements before you start. [Official Documentation](https://laravel.com/docs/6.x/installation#installation)
 
-Clone the repository
+Create web folder:\
+`sudo mkdir -p /var/www/tethys-app/`
 
-    git clone git@github.com:geolba/tethys.git
+Clone the repository to your web folder:\
+`git clone git@github.com:geolba/tethys.git /var/www/tethys-app/`
 
-Switch to the repo folder
-
-    cd tethys-app
+Switch to the repo folder:\
+`cd /var/www/tethys-app/`
 
 Install all the dependencies using composer
 

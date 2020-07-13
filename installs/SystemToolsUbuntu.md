@@ -2,11 +2,16 @@
 
 ## System Tools
 
-**install git:**
+**install and configure git with your name:**
 
-`sudo apt install git`
+```bash
+sudo apt install git
+git config --global user.name "John Doe"
+git config --global user.email john.doe@example.com
+git config --list --show-origin
+```
 
-**install curl:**
+**other useful tools:**
 
 `sudo apt install curl, unzip`
 
