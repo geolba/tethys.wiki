@@ -114,3 +114,19 @@ Test your installation:\
 
 + test java installation:\
 `java -version`
+
+## Installation certbot for https-certificate
+
++ add cerbot repository:\
+`sudo add-apt-repository ppa:certbot/certbot`\
+`sudo apt update`
++ install cerbot:\
+`sudo apt install certbot`
++ response:\
+The following NEW packages will be installed:\
+  certbot python3-acme python3-certbot python3-configargparse\
+  python3-configobj python3-future python3-icu python3-josepy python3-mock\
+  python3-ndg-httpsclient python3-parsedatetime python3-pbr\
+  python3-requests-toolbelt python3-rfc3339 python3-tz python3-zope.component\
+  python3-zope.event python3-zope.hookable python3-zope.interface\
+0 upgraded, 19 newly installed, 0 to remove and 0 not upgraded.

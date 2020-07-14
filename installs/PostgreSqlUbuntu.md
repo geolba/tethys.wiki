@@ -1,4 +1,4 @@
-## Install PostgreSQL
+# Install PostgreSQL
 
 `sudo apt install postgresql postgresql-contrib`
 

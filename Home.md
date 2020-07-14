@@ -54,6 +54,10 @@ DB_PASSWORD=new_password_here
 DB_SCHEMA=gba
 ```
 
+ `.env` - Environment variables can be set in this file
+
+***Note*** : You can quickly set the database information, the solr connection string and other variables in this file and have the application fully working.
+
 Save and close the file and generate a new application key
 
 `php artisan key:generate`
@@ -83,7 +87,7 @@ stop the service:
 
 ## Nginx Configuration
 
-sudo nano /etc/nginx/sites-available/tethys-app
+`sudo nano /etc/nginx/sites-available/tethys-app`
 
 **http-only configuration:**
 
@@ -130,7 +134,7 @@ server {
     listen [::]:443 ssl http2;
     listen 443 ssl http2;
     server_name localhost;
-    root   /var/www/repository.geologie.ac.at/public/;
+    root /var/www/tethys-app/public/;
     client_max_body_size 100M;
 
     index index.html index.htm index.php;
@@ -186,3 +190,17 @@ if everything is successful, reload updated nginx configuration:\
 `sudo service nginx reload`
 
 The website is available at the following link: <http://localhost:80>
+
+## Requesting https-certificate
+
+`sudo certbot certonly --nginx --webroot-path=/var/www/tethys-app/ -d www.your_domain.at -d your_domain.at`
+
+Adapt the settings 'ssl_certificate' and 'ssl_certificate_key' in the following file /etc/nginx/sites-available/tethys-app:\
+`sudo nano /etc/nginx/sites-available/tethys-app`
+
+```nginx
+ssl_certificate    /etc/letsencrypt/live/www.your_domain.at/fullchain.pem;
+ssl_certificate_key    /etc/letsencrypt/live/www.your_domain.at/privkey.pem;
+```
+
+Certbot will autmatically renew outdated certificates. Sytemd services 'cerbot.service' and 'certbot.timer' are checking twice daily whether certificates have been expired.
