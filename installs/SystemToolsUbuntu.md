@@ -11,9 +11,9 @@ git config --global user.email john.doe@example.com
 git config --list --show-origin
 ```
 
-**other useful tools:**
+**other useful tools: unzip is needed vor composer tool:**
 
-`sudo apt install curl, unzip`
+`sudo apt install curl unzip nano`
 
 ## Installation Nginx WebServer
 
@@ -56,11 +56,13 @@ The following NEW packages will be installed:\
 
 After installing PHP 7.4, run the commands below to open PHP default config file for Nginx...
 
+**php settings for nginx:**
+
 + Open configuration file:\
 `sudo nano /etc/php/7.4/fpm/php.ini`
-+ Then make the changes on the following lines below in the file and save. The value below are great settings to apply in your environments.
++ Update the configuration file with these and save…
 
-```ini
+```bash
 file_uploads = On
 allow_url_fopen = On
 memory_limit = 128M //= default
@@ -70,9 +72,12 @@ post_max_size = 100M //default = 8M
 date.timezone = Europe/Vienna
 ```
 
+save the file and start process manager for php:\
+`sudo service php7.4-fpm start`
+
 Everytime you make changes to PHP configuration file, you should also restart nginx web server and PHP script… To do so, run the commands below:\
-`sudo systemctl restart nginx.service`\
-`sudo systemctl restart php7.4-fpm.service`
+`sudo service nginx reload`\
+`sudo service php7.4-fpm restart`
 
 ## Installation Composer
 

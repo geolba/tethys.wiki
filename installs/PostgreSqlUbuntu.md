@@ -70,10 +70,10 @@ host    all     all    127.0.0.1/32        md5
 host    all     all    192.168.101.1/24    md5
 
 # ip of your webserver
-host    all     all   xxx.xxx.xxx.xxx/24    md5
+host    all     all   xxx.xxx.xxx.xxx/32    md5
 ```
 
-## App setup
+## App database setup
 
 let’s connect as the superuser “postgres” to make the changes:\
 `sudo su -l postgres`
