@@ -13,7 +13,7 @@ git config --list --show-origin
 
 **other useful tools: unzip is needed vor composer tool:**
 
-`sudo apt install curl unzip nano`
+`sudo apt install curl unzip nano wget`
 
 ## Installation Nginx WebServer
 
