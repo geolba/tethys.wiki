@@ -2,7 +2,7 @@
 
 ## Installation SOLR
 
-+ cd /opt/
++ `cd /opt/`
 + Download solr source code:\
 `sudo wget https://www-eu.apache.org/dist/lucene/solr/7.7.3/solr-7.7.3.tgz`
 + extract compressed source code:
@@ -93,9 +93,6 @@ sudo mv /home/user/solrconfig.xml /var/solr/data/tethys_data/conf/
 Output Will be:\
 Created new core 'tethys_data'
 
-delete your solr index:\
-`sudo su - solr -c "/opt/solr/bin/solr delete -c tethys_data"`
-
 ## Manage Solr service
 
 ```bash
@@ -105,6 +102,9 @@ sudo service solr stop
 ```
 
 ## Uninstall SOLR
+
+delete your solr index:\
+`sudo su - solr -c "/opt/solr/bin/solr delete -c tethys_data"`
 
 ```bash
 sudo service solr stop

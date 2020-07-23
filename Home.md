@@ -41,6 +41,8 @@ Copy the example env file and make the required configuration changes in the .en
 
 `cp .env.example .env`
 
+ `.env` - Environment variables can be set in this file
+
 Configure your database connection in .env-file e.g.:
 `nano .env`
 
@@ -54,7 +56,12 @@ DB_PASSWORD=new_password_here
 DB_SCHEMA=gba
 ```
 
- `.env` - Environment variables can be set in this file
+also set the solr connection string:
+
+```ini
+SOLR_HOST=localhost
+SOLR_CORE=tethys_data
+```
 
 ***Note*** : You can quickly set the database information, the solr connection string and other variables in this file and have the application fully working.
 
